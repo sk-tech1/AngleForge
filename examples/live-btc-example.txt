@@ -1,0 +1,10 @@
+ANGLEFORGE — BTCUSDT 15m  |  Price 43,134.69
+Angle: falling (-0.073%/candle, ~-30 deg visual)
+Trend score: -74/100  |  Bias: SHORT  |  Confidence: HIGH
+EMA 9/21/50: 43,509.93 / 43,755.30 / 44,107.52  |  RSI 25.7  |  ATR 287.69  |  VWAP 44,512.04
+Volume: 2.5x average, bias -0.68  |  Support 42,940.59  |  Resistance 44,435.99
+Entry: Do not chase. Wait 15-45 minutes for a pullback toward EMA9 43,509.93, then re-check.
+Invalidation/stop: 43,479.92  |  Target: 42,940.59  |  R:R 0.56
+Why: EMA9 < EMA21 (-18); EMA21 < EMA50 (-14); Price < EMA50 (-10); Price < VWAP (-8); Candle slope -0.073%/candle (-4); RSI 25.7 neutral (+0); Volume bias -0.68 (last 10 candles) (-10); Volume spike 2.5x average — move has participation; Higher timeframe 1h trend agrees (-10)
+Risk: Analysis only, not financial advice. No tool can guarantee profit; size small, honour the invalidation level, and expect losing trades.
+Plan: risk 1.0% of 1,000.00 = 10.00 max loss; size 0.028966 units (~1,249.46 value).
