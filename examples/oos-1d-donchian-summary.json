@@ -1,0 +1,17 @@
+{
+ "label": "donchian_long",
+ "trades": 103,
+ "wins": 30,
+ "losses": 73,
+ "win_rate_pct": 29.1,
+ "avg_r": 0.039,
+ "total_r": 4.04,
+ "max_drawdown_r": 20.4,
+ "profit_factor": 1.054,
+ "days": 1000.0,
+ "signals_per_day": 0.1,
+ "zero_signal_days": 931,
+ "zero_signal_days_pct": 93.1,
+ "best_streak": 7,
+ "worst_streak": -20
+}
