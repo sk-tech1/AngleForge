@@ -1,0 +1,17 @@
+{
+ "label": "breakout_astra70",
+ "trades": 85,
+ "wins": 24,
+ "losses": 61,
+ "win_rate_pct": 28.2,
+ "avg_r": -0.29,
+ "total_r": -24.68,
+ "max_drawdown_r": 34.55,
+ "profit_factor": 0.644,
+ "days": 250.0,
+ "signals_per_day": 0.34,
+ "zero_signal_days": 216,
+ "zero_signal_days_pct": 86.4,
+ "best_streak": 7,
+ "worst_streak": -13
+}
