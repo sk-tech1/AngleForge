@@ -1,0 +1,50 @@
+# AngleForge — private cheezein kabhi repo me nahi jayengi.
+# Secrets sirf environment / GitHub Secrets me rehte hain, code me nahi.
+
+# --- Secrets / keys / env ---
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*private_key*
+*secret*
+credentials*
+.angleforge/
+
+# --- Paper / forward-test records (asal record local rehta hai) ---
+paper/*
+!paper/.gitkeep
+*.jsonl
+*.db
+*.sqlite
+*.sqlite3
+scan_runs.csv
+paper_signals.csv
+coingecko_cache.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- Local config / editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Build / installer output ---
+dist/
+build/
+*.zip
+*.msi
+*.exe
+*.dmg
+
+# --- Logs / outbox ---
+*.log
+outbox/
