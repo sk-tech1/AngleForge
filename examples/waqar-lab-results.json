@@ -1,0 +1,699 @@
+{
+ "universe": [
+  "BTCUSDT",
+  "ETHUSDT",
+  "SOLUSDT",
+  "BNBUSDT",
+  "XRPUSDT",
+  "ADAUSDT",
+  "DOGEUSDT",
+  "LINKUSDT",
+  "AVAXUSDT",
+  "DOTUSDT",
+  "LTCUSDT",
+  "NEARUSDT"
+ ],
+ "funding_oi": "unavailable: fapi.binance.com HTTP 451 geo-block from this machine 2026-12-17; detector is price+volume only",
+ "cascade": {
+  "crash_rebound": {
+   "train": {
+    "label": "crash_rebound",
+    "trades": 63,
+    "wins": 30,
+    "losses": 33,
+    "win_rate_pct": 47.6,
+    "avg_r": 0.011,
+    "total_r": 0.7,
+    "max_drawdown_r": 13.64,
+    "profit_factor": 1.026,
+    "days": 1000.0,
+    "signals_per_day": 0.06,
+    "zero_signal_days": 980,
+    "zero_signal_days_pct": 98.0,
+    "best_streak": 5,
+    "worst_streak": -14,
+    "bootstrap_ci95_avg_r": [
+     -0.244,
+     0.274
+    ]
+   },
+   "train_support": {
+    "label": "support",
+    "trades": 57,
+    "wins": 26,
+    "losses": 31,
+    "win_rate_pct": 45.6,
+    "avg_r": -0.039,
+    "total_r": -2.22,
+    "max_drawdown_r": 12.63,
+    "profit_factor": 0.911,
+    "days": 1000.0,
+    "signals_per_day": 0.06,
+    "zero_signal_days": 983,
+    "zero_signal_days_pct": 98.3,
+    "best_streak": 5,
+    "worst_streak": -13,
+    "bootstrap_ci95_avg_r": [
+     -0.297,
+     0.232
+    ]
+   },
+   "train_nosupport": {
+    "label": "nosupport",
+    "trades": 6,
+    "wins": 4,
+    "losses": 2,
+    "win_rate_pct": 66.7,
+    "avg_r": 0.487,
+    "total_r": 2.92,
+    "max_drawdown_r": 1.04,
+    "profit_factor": 2.423,
+    "days": 1000.0,
+    "signals_per_day": 0.01,
+    "zero_signal_days": 994,
+    "zero_signal_days_pct": 99.4,
+    "best_streak": 1,
+    "worst_streak": -1,
+    "bootstrap_ci95_avg_r": [
+     -0.517,
+     1.473
+    ]
+   },
+   "test": {
+    "label": "crash_rebound",
+    "trades": 88,
+    "wins": 33,
+    "losses": 55,
+    "win_rate_pct": 37.5,
+    "avg_r": -0.104,
+    "total_r": -9.16,
+    "max_drawdown_r": 24.72,
+    "profit_factor": 0.787,
+    "days": 1000.0,
+    "signals_per_day": 0.09,
+    "zero_signal_days": 971,
+    "zero_signal_days_pct": 97.1,
+    "best_streak": 11,
+    "worst_streak": -19,
+    "bootstrap_ci95_avg_r": [
+     -0.319,
+     0.115
+    ]
+   },
+   "test_support": {
+    "label": "support",
+    "trades": 77,
+    "wins": 30,
+    "losses": 47,
+    "win_rate_pct": 39.0,
+    "avg_r": -0.078,
+    "total_r": -6.04,
+    "max_drawdown_r": 23.34,
+    "profit_factor": 0.83,
+    "days": 1000.0,
+    "signals_per_day": 0.08,
+    "zero_signal_days": 975,
+    "zero_signal_days_pct": 97.5,
+    "best_streak": 11,
+    "worst_streak": -17,
+    "bootstrap_ci95_avg_r": [
+     -0.296,
+     0.157
+    ]
+   },
+   "test_nosupport": {
+    "label": "nosupport",
+    "trades": 11,
+    "wins": 3,
+    "losses": 8,
+    "win_rate_pct": 27.3,
+    "avg_r": -0.284,
+    "total_r": -3.12,
+    "max_drawdown_r": 4.01,
+    "profit_factor": 0.577,
+    "days": 1000.0,
+    "signals_per_day": 0.01,
+    "zero_signal_days": 992,
+    "zero_signal_days_pct": 99.2,
+    "best_streak": 1,
+    "worst_streak": -3,
+    "bootstrap_ci95_avg_r": [
+     -0.9,
+     0.464
+    ]
+   }
+  },
+  "cascade_reclaim": {
+   "train": {
+    "label": "cascade_reclaim",
+    "trades": 13,
+    "wins": 3,
+    "losses": 10,
+    "win_rate_pct": 23.1,
+    "avg_r": -0.433,
+    "total_r": -5.63,
+    "max_drawdown_r": 6.06,
+    "profit_factor": 0.301,
+    "days": 1000.0,
+    "signals_per_day": 0.01,
+    "zero_signal_days": 995,
+    "zero_signal_days_pct": 99.5,
+    "best_streak": 1,
+    "worst_streak": -7,
+    "bootstrap_ci95_avg_r": [
+     -0.817,
+     0.072
+    ]
+   },
+   "train_support": {
+    "label": "support",
+    "trades": 11,
+    "wins": 2,
+    "losses": 9,
+    "win_rate_pct": 18.2,
+    "avg_r": -0.626,
+    "total_r": -6.88,
+    "max_drawdown_r": 7.1,
+    "profit_factor": 0.061,
+    "days": 1000.0,
+    "signals_per_day": 0.01,
+    "zero_signal_days": 997,
+    "zero_signal_days_pct": 99.7,
+    "best_streak": 1,
+    "worst_streak": -8,
+    "bootstrap_ci95_avg_r": [
+     -0.904,
+     -0.312
+    ]
+   },
+   "train_nosupport": {
+    "label": "nosupport",
+    "trades": 2,
+    "wins": 1,
+    "losses": 1,
+    "win_rate_pct": 50.0,
+    "avg_r": 0.625,
+    "total_r": 1.25,
+    "max_drawdown_r": 0.72,
+    "profit_factor": 2.73,
+    "days": 1000.0,
+    "signals_per_day": 0.0,
+    "zero_signal_days": 998,
+    "zero_signal_days_pct": 99.8,
+    "best_streak": 1,
+    "worst_streak": -1,
+    "bootstrap_ci95_avg_r": null
+   },
+   "test": {
+    "label": "cascade_reclaim",
+    "trades": 21,
+    "wins": 4,
+    "losses": 17,
+    "win_rate_pct": 19.0,
+    "avg_r": -0.396,
+    "total_r": -8.31,
+    "max_drawdown_r": 10.29,
+    "profit_factor": 0.437,
+    "days": 1000.0,
+    "signals_per_day": 0.02,
+    "zero_signal_days": 989,
+    "zero_signal_days_pct": 98.9,
+    "best_streak": 1,
+    "worst_streak": -6,
+    "bootstrap_ci95_avg_r": [
+     -0.789,
+     0.075
+    ]
+   },
+   "test_support": {
+    "label": "support",
+    "trades": 18,
+    "wins": 3,
+    "losses": 15,
+    "win_rate_pct": 16.7,
+    "avg_r": -0.459,
+    "total_r": -8.25,
+    "max_drawdown_r": 10.23,
+    "profit_factor": 0.351,
+    "days": 1000.0,
+    "signals_per_day": 0.02,
+    "zero_signal_days": 991,
+    "zero_signal_days_pct": 99.1,
+    "best_streak": 1,
+    "worst_streak": -7,
+    "bootstrap_ci95_avg_r": [
+     -0.85,
+     0.014
+    ]
+   },
+   "test_nosupport": {
+    "label": "nosupport",
+    "trades": 3,
+    "wins": 1,
+    "losses": 2,
+    "win_rate_pct": 33.3,
+    "avg_r": -0.02,
+    "total_r": -0.06,
+    "max_drawdown_r": 1.02,
+    "profit_factor": 0.971,
+    "days": 1000.0,
+    "signals_per_day": 0.0,
+    "zero_signal_days": 997,
+    "zero_signal_days_pct": 99.7,
+    "best_streak": 0,
+    "worst_streak": -1,
+    "bootstrap_ci95_avg_r": null
+   }
+  },
+  "crash_control": {
+   "train": {
+    "label": "crash_control",
+    "trades": 214,
+    "wins": 83,
+    "losses": 131,
+    "win_rate_pct": 38.8,
+    "avg_r": -0.079,
+    "total_r": -16.8,
+    "max_drawdown_r": 42.53,
+    "profit_factor": 0.855,
+    "days": 1000.0,
+    "signals_per_day": 0.21,
+    "zero_signal_days": 928,
+    "zero_signal_days_pct": 92.8,
+    "best_streak": 11,
+    "worst_streak": -29,
+    "bootstrap_ci95_avg_r": [
+     -0.229,
+     0.074
+    ]
+   },
+   "test": {
+    "label": "crash_control",
+    "trades": 223,
+    "wins": 68,
+    "losses": 155,
+    "win_rate_pct": 30.5,
+    "avg_r": -0.244,
+    "total_r": -54.52,
+    "max_drawdown_r": 58.62,
+    "profit_factor": 0.595,
+    "days": 1000.0,
+    "signals_per_day": 0.22,
+    "zero_signal_days": 919,
+    "zero_signal_days_pct": 91.9,
+    "best_streak": 6,
+    "worst_streak": -23,
+    "bootstrap_ci95_avg_r": [
+     -0.382,
+     -0.104
+    ]
+   }
+  }
+ },
+ "confluence": {
+  "train": {
+   "baseline_all": {
+    "label": "baseline",
+    "trades": 86,
+    "wins": 35,
+    "losses": 51,
+    "win_rate_pct": 40.7,
+    "avg_r": 0.521,
+    "total_r": 44.82,
+    "max_drawdown_r": 23.55,
+    "profit_factor": 1.857,
+    "days": 1000.0,
+    "signals_per_day": 0.09,
+    "zero_signal_days": 937,
+    "zero_signal_days_pct": 93.7,
+    "best_streak": 12,
+    "worst_streak": -14,
+    "bootstrap_ci95_avg_r": [
+     0.114,
+     0.942
+    ]
+   },
+   "conf>=4": {
+    "label": "conf>=4",
+    "trades": 44,
+    "wins": 16,
+    "losses": 28,
+    "win_rate_pct": 36.4,
+    "avg_r": 0.334,
+    "total_r": 14.68,
+    "max_drawdown_r": 7.39,
+    "profit_factor": 1.512,
+    "days": 1000.0,
+    "signals_per_day": 0.04,
+    "zero_signal_days": 967,
+    "zero_signal_days_pct": 96.7,
+    "best_streak": 5,
+    "worst_streak": -7,
+    "bootstrap_ci95_avg_r": [
+     -0.169,
+     0.885
+    ]
+   },
+   "conf>=5": {
+    "label": "conf>=5",
+    "trades": 7,
+    "wins": 2,
+    "losses": 5,
+    "win_rate_pct": 28.6,
+    "avg_r": 0.118,
+    "total_r": 0.82,
+    "max_drawdown_r": 4.1,
+    "profit_factor": 1.16,
+    "days": 1000.0,
+    "signals_per_day": 0.01,
+    "zero_signal_days": 994,
+    "zero_signal_days_pct": 99.4,
+    "best_streak": 1,
+    "worst_streak": -4,
+    "bootstrap_ci95_avg_r": [
+     -1.027,
+     1.828
+    ]
+   },
+   "conf=1": {
+    "label": "conf=1",
+    "trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_rate_pct": 0.0,
+    "avg_r": -1.015,
+    "total_r": -1.01,
+    "max_drawdown_r": 1.01,
+    "profit_factor": 0.0,
+    "days": 1000.0,
+    "signals_per_day": 0.0,
+    "zero_signal_days": 999,
+    "zero_signal_days_pct": 99.9,
+    "best_streak": 0,
+    "worst_streak": -1,
+    "bootstrap_ci95_avg_r": null
+   },
+   "conf=2": {
+    "label": "conf=2",
+    "trades": 9,
+    "wins": 4,
+    "losses": 5,
+    "win_rate_pct": 44.4,
+    "avg_r": 0.748,
+    "total_r": 6.73,
+    "max_drawdown_r": 3.08,
+    "profit_factor": 2.312,
+    "days": 1000.0,
+    "signals_per_day": 0.01,
+    "zero_signal_days": 991,
+    "zero_signal_days_pct": 99.1,
+    "best_streak": 3,
+    "worst_streak": -3,
+    "bootstrap_ci95_avg_r": [
+     -0.582,
+     2.078
+    ]
+   },
+   "conf=3": {
+    "label": "conf=3",
+    "trades": 32,
+    "wins": 15,
+    "losses": 17,
+    "win_rate_pct": 46.9,
+    "avg_r": 0.763,
+    "total_r": 24.43,
+    "max_drawdown_r": 14.11,
+    "profit_factor": 2.4,
+    "days": 1000.0,
+    "signals_per_day": 0.03,
+    "zero_signal_days": 974,
+    "zero_signal_days_pct": 97.4,
+    "best_streak": 7,
+    "worst_streak": -8,
+    "bootstrap_ci95_avg_r": [
+     0.098,
+     1.473
+    ]
+   },
+   "conf=4": {
+    "label": "conf=4",
+    "trades": 37,
+    "wins": 14,
+    "losses": 23,
+    "win_rate_pct": 37.8,
+    "avg_r": 0.375,
+    "total_r": 13.86,
+    "max_drawdown_r": 7.39,
+    "profit_factor": 1.588,
+    "days": 1000.0,
+    "signals_per_day": 0.04,
+    "zero_signal_days": 969,
+    "zero_signal_days_pct": 96.9,
+    "best_streak": 4,
+    "worst_streak": -7,
+    "bootstrap_ci95_avg_r": [
+     -0.215,
+     1.013
+    ]
+   },
+   "conf=5": {
+    "label": "conf=5",
+    "trades": 7,
+    "wins": 2,
+    "losses": 5,
+    "win_rate_pct": 28.6,
+    "avg_r": 0.118,
+    "total_r": 0.82,
+    "max_drawdown_r": 4.1,
+    "profit_factor": 1.16,
+    "days": 1000.0,
+    "signals_per_day": 0.01,
+    "zero_signal_days": 994,
+    "zero_signal_days_pct": 99.4,
+    "best_streak": 1,
+    "worst_streak": -4,
+    "bootstrap_ci95_avg_r": [
+     -1.027,
+     1.828
+    ]
+   }
+  },
+  "test": {
+   "baseline_all": {
+    "label": "baseline",
+    "trades": 96,
+    "wins": 25,
+    "losses": 71,
+    "win_rate_pct": 26.0,
+    "avg_r": -0.006,
+    "total_r": -0.54,
+    "max_drawdown_r": 19.38,
+    "profit_factor": 0.993,
+    "days": 1000.0,
+    "signals_per_day": 0.1,
+    "zero_signal_days": 936,
+    "zero_signal_days_pct": 93.6,
+    "best_streak": 6,
+    "worst_streak": -19,
+    "bootstrap_ci95_avg_r": [
+     -0.34,
+     0.35
+    ]
+   },
+   "conf>=4": {
+    "label": "conf>=4",
+    "trades": 47,
+    "wins": 9,
+    "losses": 38,
+    "win_rate_pct": 19.1,
+    "avg_r": -0.305,
+    "total_r": -14.32,
+    "max_drawdown_r": 18.75,
+    "profit_factor": 0.632,
+    "days": 1000.0,
+    "signals_per_day": 0.05,
+    "zero_signal_days": 959,
+    "zero_signal_days_pct": 95.9,
+    "best_streak": 4,
+    "worst_streak": -11,
+    "bootstrap_ci95_avg_r": [
+     -0.693,
+     0.165
+    ]
+   },
+   "conf>=5": {
+    "label": "conf>=5",
+    "trades": 7,
+    "wins": 1,
+    "losses": 6,
+    "win_rate_pct": 14.3,
+    "avg_r": -0.455,
+    "total_r": -3.19,
+    "max_drawdown_r": 4.11,
+    "profit_factor": 0.482,
+    "days": 1000.0,
+    "signals_per_day": 0.01,
+    "zero_signal_days": 994,
+    "zero_signal_days_pct": 99.4,
+    "best_streak": 1,
+    "worst_streak": -4,
+    "bootstrap_ci95_avg_r": [
+     -1.031,
+     0.688
+    ]
+   },
+   "conf=1": {
+    "label": "conf=1",
+    "trades": 5,
+    "wins": 2,
+    "losses": 3,
+    "win_rate_pct": 40.0,
+    "avg_r": 0.575,
+    "total_r": 2.87,
+    "max_drawdown_r": 2.04,
+    "profit_factor": 1.936,
+    "days": 1000.0,
+    "signals_per_day": 0.01,
+    "zero_signal_days": 997,
+    "zero_signal_days_pct": 99.7,
+    "best_streak": 2,
+    "worst_streak": -2,
+    "bootstrap_ci95_avg_r": [
+     -1.024,
+     2.174
+    ]
+   },
+   "conf=2": {
+    "label": "conf=2",
+    "trades": 12,
+    "wins": 5,
+    "losses": 7,
+    "win_rate_pct": 41.7,
+    "avg_r": 0.642,
+    "total_r": 7.71,
+    "max_drawdown_r": 4.11,
+    "profit_factor": 2.074,
+    "days": 1000.0,
+    "signals_per_day": 0.01,
+    "zero_signal_days": 992,
+    "zero_signal_days_pct": 99.2,
+    "best_streak": 2,
+    "worst_streak": -4,
+    "bootstrap_ci95_avg_r": [
+     -0.359,
+     1.645
+    ]
+   },
+   "conf=3": {
+    "label": "conf=3",
+    "trades": 32,
+    "wins": 9,
+    "losses": 23,
+    "win_rate_pct": 28.1,
+    "avg_r": 0.1,
+    "total_r": 3.2,
+    "max_drawdown_r": 7.27,
+    "profit_factor": 1.136,
+    "days": 1000.0,
+    "signals_per_day": 0.03,
+    "zero_signal_days": 973,
+    "zero_signal_days_pct": 97.3,
+    "best_streak": 3,
+    "worst_streak": -6,
+    "bootstrap_ci95_avg_r": [
+     -0.523,
+     0.724
+    ]
+   },
+   "conf=4": {
+    "label": "conf=4",
+    "trades": 40,
+    "wins": 8,
+    "losses": 32,
+    "win_rate_pct": 20.0,
+    "avg_r": -0.278,
+    "total_r": -11.13,
+    "max_drawdown_r": 15.56,
+    "profit_factor": 0.66,
+    "days": 1000.0,
+    "signals_per_day": 0.04,
+    "zero_signal_days": 965,
+    "zero_signal_days_pct": 96.5,
+    "best_streak": 4,
+    "worst_streak": -11,
+    "bootstrap_ci95_avg_r": [
+     -0.723,
+     0.21
+    ]
+   },
+   "conf=5": {
+    "label": "conf=5",
+    "trades": 7,
+    "wins": 1,
+    "losses": 6,
+    "win_rate_pct": 14.3,
+    "avg_r": -0.455,
+    "total_r": -3.19,
+    "max_drawdown_r": 4.11,
+    "profit_factor": 0.482,
+    "days": 1000.0,
+    "signals_per_day": 0.01,
+    "zero_signal_days": 994,
+    "zero_signal_days_pct": 99.4,
+    "best_streak": 1,
+    "worst_streak": -4,
+    "bootstrap_ci95_avg_r": [
+     -1.031,
+     0.688
+    ]
+   }
+  }
+ },
+ "probability_calibration": {
+  "conf=1": {
+   "train_n": 1,
+   "train_win_rate_pct": 0.0,
+   "laplace_probability_pct": 33.3,
+   "train_avg_r": -1.015,
+   "test_n": 5,
+   "test_win_rate_pct": 40.0,
+   "test_avg_r": 0.575
+  },
+  "conf=2": {
+   "train_n": 9,
+   "train_win_rate_pct": 44.4,
+   "laplace_probability_pct": 45.5,
+   "train_avg_r": 0.748,
+   "test_n": 12,
+   "test_win_rate_pct": 41.7,
+   "test_avg_r": 0.642
+  },
+  "conf=3": {
+   "train_n": 32,
+   "train_win_rate_pct": 46.9,
+   "laplace_probability_pct": 47.1,
+   "train_avg_r": 0.763,
+   "test_n": 32,
+   "test_win_rate_pct": 28.1,
+   "test_avg_r": 0.1
+  },
+  "conf=4": {
+   "train_n": 37,
+   "train_win_rate_pct": 37.8,
+   "laplace_probability_pct": 38.5,
+   "train_avg_r": 0.375,
+   "test_n": 40,
+   "test_win_rate_pct": 20.0,
+   "test_avg_r": -0.278
+  },
+  "conf=5": {
+   "train_n": 7,
+   "train_win_rate_pct": 28.6,
+   "laplace_probability_pct": 33.3,
+   "train_avg_r": 0.118,
+   "test_n": 7,
+   "test_win_rate_pct": 14.3,
+   "test_avg_r": -0.455
+  }
+ }
+}
